@@ -21,4 +21,4 @@ The table updates itself. The list under "New in 0.2.0-beta.3" and the films do 
 
 ## Pictures and branches
 
-The README names its pictures by their full address on `main`. On another branch it therefore shows the pictures that are on `main`. GitHub can keep an old picture for a few minutes.
+The README names its pictures by their full address on `main`. On another branch it therefore shows the pictures that are on `main`. Browsers can keep an old picture for a while, so give a picture that changed a new file name.

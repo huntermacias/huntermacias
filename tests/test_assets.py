@@ -25,7 +25,7 @@ class ProfileTests(unittest.TestCase):
     def test_header_has_a_dot_for_every_request(self):
         requests = (ROOT / 'scripts/data/run.bin').stat().st_size // 5
         for theme in ('dark', 'light'):
-            still = (ROOT / f'assets/hero-{theme}-still.svg').read_text(encoding='utf-8')
+            still = (ROOT / f'assets/requests-{theme}-still.svg').read_text(encoding='utf-8')
             self.assertEqual(sum(d.count('h') for d in re.findall(r' d="(M0 0m[^"]+)"', still)), requests)
         self.assertIn(f'all {requests:,} of them', README)
 

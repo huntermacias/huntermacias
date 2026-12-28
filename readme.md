@@ -5,10 +5,10 @@
 -->
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/huntermacias/huntermacias/main/assets/hero-light-still.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/huntermacias/huntermacias/main/assets/hero-dark-still.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/huntermacias/huntermacias/main/assets/hero-light.svg" />
-  <img src="https://raw.githubusercontent.com/huntermacias/huntermacias/main/assets/hero-dark.svg" width="100%" alt="Hunter Macias, written in 12,220 dots. The dots fall into the chart of a load test, where a band of orange ones stands far above the rest, and then become the name again." />
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/huntermacias/huntermacias/main/assets/requests-light-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/huntermacias/huntermacias/main/assets/requests-dark-still.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/huntermacias/huntermacias/main/assets/requests-light.svg" />
+  <img src="https://raw.githubusercontent.com/huntermacias/huntermacias/main/assets/requests-dark.svg" width="100%" alt="Hunter Macias, written in 12,220 dots. The dots fall into the chart of a load test, where a band of orange ones stands far above the rest, and then become the name again." />
 </picture>
 
 <sub>Every dot is one request from a real load test in Spikeproof, all 12,220 of them. The test passed. The orange ones are the thirty seconds that didn’t.</sub>
@@ -27,12 +27,14 @@ I’m Hunter, a software engineer in Seattle. I work on quality and performance 
 
 **A local-first workspace for performance engineering.** Draw the journey a user takes, load it with k6, and find the moment and the step where it went wrong.
 
+<p>
 <a href="https://spikeproof.dev">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/huntermacias/huntermacias/main/assets/spikeproof-still.webp" />
     <img src="https://raw.githubusercontent.com/huntermacias/huntermacias/main/assets/spikeproof.webp" width="100%" alt="A finished run in Spikeproof. It says: Passed. p95 was 39 ms over the run, and about 288 ms in its slowest window. A playhead moves through load, latency and virtual users, and p95 turns red in the slow stretch." />
   </picture>
 </a>
+</p>
 
 New in 0.2.0-beta.3:
 
@@ -49,12 +51,14 @@ New in 0.2.0-beta.3:
 
 **The workspace that notices when your notes go out of date.** Link a sentence to the line of code that makes it true. When the code changes, the sentence is flagged until a person has looked.
 
+<p>
 <a href="https://tessalore.app">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/huntermacias/huntermacias/main/assets/tessalore-still.webp" />
     <img src="https://raw.githubusercontent.com/huntermacias/huntermacias/main/assets/tessalore.webp" width="100%" alt="A document in Tessalore. The sentence “It keeps 48 hours of readings” is linked to a line of code. The code changes from 48 to 24, the sentence is flagged, and one click brings it up to date." />
   </picture>
 </a>
+</p>
 
 - **Try a number before you change it.** What if shows every figure and document that would move, and touches nothing until you say so.
 - **See what stops with what.** Paste a list of services, or drop in Compose or Kubernetes files, and get a map that answers.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw assets/hero-{dark,light}[-still].svg: a name made of a load test.
+"""Draw assets/requests-{dark,light}[-still].svg: a name made of a load test.
 
 Every dot is one HTTP request from the run that spikeproof.dev shows (scripts/data/run.bin: all start times as 16 bits of
 160 s, then all latencies as 16 bits of 12 doublings from 1 ms, then one byte each for the operation). The dots begin as
@@ -209,7 +209,7 @@ def main():
                 )
             svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-labelledby="t d"><title id="t">Hunter Macias</title>'
                    f'<desc id="d">The name Hunter Macias, drawn with {n:,} dots. Each is one request of a real load test, and the {len(slow)} that took longer than {GOAL} ms are orange.</desc>{chart}{body}</svg>')
-            (ASSETS / f'hero-{theme}{"-still" if still else ""}.svg').write_text(svg)
+            (ASSETS / f'requests-{theme}{"-still" if still else ""}.svg').write_text(svg)
 
 
 if __name__ == '__main__':
