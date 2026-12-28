@@ -1,0 +1,39 @@
+name: Update the releases on my profile
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Every day at 16:37 UTC. GitHub can start it later.
+    - cron: '37 16 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-releases
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the public releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_releases.py
+      - name: Commit only if something was released
+        run: |
+          git add readme.md
+          if git diff --cached --quiet; then
+            echo 'No new release.'
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Profile: latest releases'
+          git push
